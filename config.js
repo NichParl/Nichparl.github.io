@@ -21,11 +21,11 @@ const CONFIG = {
   // BASICS — name, contact, headshot
   // =========================================================
 
-  name: "Jane Cartographer",
+  name: "Nick Parlavecchio",
   tagline: "GIS Analyst & Community-Engaged Cartographer",
   location: "Richmond, Virginia",
 
-  email:    "jane.cartographer@example.com",
+  email:    "nicholas.parlavecchio@richmond.edu",
   github:   "https://github.com/yourusername",
   linkedin: "https://linkedin.com/in/yourusername",
   website:  "",   // leave as "" to hide
